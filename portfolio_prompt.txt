@@ -1,0 +1,31 @@
+Create a simple portfolio website using only HTML and CSS with the following specifications:
+
+**Design Requirements:**
+- Default theme: Clean white background with dark text
+- Include a theme toggle button at the top of the page that switches between light (white) and dark themes
+- Use modern, minimalist design with responsive layout
+- Font: Use a clean, readable font like Arial or Helvetica
+
+**Content Structure:**
+- Header section with theme toggle button
+- Personal information section:
+  - Name: Đinh Thị Kim Hồng
+  - Profession: Sinh viên khoa CNTT - Đồ họa kĩ thuật số (Computer Science Student - Digital Graphics)
+- Portfolio/Projects section:
+  - Title: Công trình đã công bố (Published Works)
+  - Content: thích vẽ 2D và vẽ 3D (likes drawing 2D and 3D)
+
+**Technical Implementation:**
+- Use CSS variables for theme colors to enable easy switching
+- Theme toggle should use JavaScript for functionality (but keep it minimal)
+- Ensure the page is fully responsive on mobile and desktop
+- No external libraries or frameworks - pure HTML and CSS only
+
+**File Structure:**
+- index.html: Main HTML file
+- styles.css: CSS file for styling
+
+**Additional Notes:**
+- Make the design professional and suitable for a student portfolio
+- Include subtle animations or transitions for the theme switch
+- Ensure good contrast and accessibility in both themes
